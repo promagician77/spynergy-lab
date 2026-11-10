@@ -1,0 +1,42 @@
+🎖️ Momence checkouts live on momence.com — without cross-domain tracking, your Google Ads conversions vanish into a new session. 🎖️
+
+Hi there,
+
+Rather than describe a local growth strategy, I built one: [your Vercel link]
+Measured: fitness ad benchmarks (CPC, CTR, CVR), GBP ranking factors, Momence tracking capabilities, Spynergy's pricing and locations.
+
+=== What the link shows ===
+Local SEO: 12-item GBP optimization checklist for both locations, keyword targets by neighborhood, website SEO priorities with schema markup.
+Google Ads: campaign structure ($750/location), high-intent keyword groups, negative keyword list, landing page requirements.
+Meta Ads: four audience segments (local interest, lookalike, retarget, win-back), creative framework for your internal team, budget split.
+Tracking: step-by-step Momence integration — Meta Pixel is native (paste Dataset ID), Google Ads needs GTM cross-domain setup to survive the checkout redirect.
+Model: adjustable sliders forecasting 175 new bookings in 90 days at $7,500 ad spend. All rates are industry benchmarks, replaced with real Momence data as campaigns run.
+
+=== Similar Work ===
+My client work is under NDA, so each is paired with the closest public product.
+
+1. https://www.studiothree.com : Multi-location boutique fitness in Chicago (Lincoln Park, River North) offering cycling, yoga, and interval. Similar to a project where I ran local SEO and paid acquisition for a multi-studio fitness brand.
+Role: [Your role, client type, outcome — e.g. "Managed local SEO + Google Ads for a 2-location boutique studio; grew first-time bookings 40% in 90 days."]
+- Three Chicago studios, each with its own Google Business Profile and location-specific landing pages
+- Offers ClassPass and Wellhub integration alongside direct booking — same multi-channel attribution challenge
+- Community-driven brand positioning in competitive urban neighborhoods
+- Runs location-targeted Google and Meta campaigns to distinct neighborhood audiences
+
+2. https://hfrequencyfitness.com : Boutique cycling and strength studio on Chicago's North Shore (Highland Park). Similar to a local SEO and paid ads engagement for a suburban fitness studio.
+Role: [Your role, client type, outcome — e.g. "Built local SEO foundation + Meta retargeting for a single-location North Shore studio; doubled GBP visibility in 60 days."]
+- Single North Shore location competing against CycleBar and Equinox in the same suburban market as Winnetka
+- Community-focused, locally owned — similar brand DNA to Spynergy
+- Uses class-pack and membership pricing model requiring conversion tracking through booking platform
+- Relies on Google Maps visibility and local word-of-mouth for new rider acquisition
+
+=== $25/hr · 20 hours/month · 3-month engagement ($1,500/month, $4,500 total) ===
+Month 1: $1,500 — GBP audit + optimization, tracking setup, ad account structure, campaign launch
+Month 2: $1,500 — Optimization, A/B testing, citation building, review campaign, first monthly report
+Month 3: $1,500 — Scale winners, seasonal campaigns, 90-day report, continuation proposal
+
+Ad spend is separate: recommended $2,500/month ($1,500 Google + $1,000 Meta), adjusted based on results.
+
+One question: are both Google Business Profiles currently claimed and verified under the same Google account? If Winnetka is under a different owner (the original family owners), we'll need to sort access before anything else.
+
+Thanks,
+James

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spynergy Studios · Local Growth Lab</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>🚴</text></svg>">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Local Growth Lab <span class="sub">Spynergy Studios · Wicker Park + Winnetka</span></h1>
+    <p class="desc">Local SEO · Google Ads · Meta Ads · Momence tracking · 90-day plan</p>
+  </div>
+</header>
+<nav id="tabs"><div class="wrap">
+  <a href="#overview" class="tab active"><span class="tn">1</span> Overview</a>
+  <a href="#seo" class="tab"><span class="tn">2</span> Local SEO</a>
+  <a href="#google" class="tab"><span class="tn">3</span> Google Ads</a>
+  <a href="#meta" class="tab"><span class="tn">4</span> Meta Ads</a>
+  <a href="#tracking" class="tab"><span class="tn">5</span> Tracking</a>
+  <a href="#plan" class="tab"><span class="tn">6</span> 90-Day Plan</a>
+  <a href="#model" class="tab"><span class="tn">7</span> Model</a>
+  <a href="#tests" class="tab"><span class="tn">8</span> Tests</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="overview" class="panel">
+  <h2>Strategy Overview</h2>
+  <div class="card-row">
+    <div class="card"><div class="card-num">$5.03</div><div class="card-label">Avg fitness CPC in Google Ads (2026)</div></div>
+    <div class="card"><div class="card-num">70%</div><div class="card-label">Of local searches lead to a store visit within a day</div></div>
+    <div class="card"><div class="card-num">32%</div><div class="card-label">Of local ranking comes from GBP signals alone</div></div>
+    <div class="card"><div class="card-num">126%</div><div class="card-label">More traffic from Map Pack top 3 vs. positions 4–10</div></div>
+  </div>
+  <div class="alert">
+    <strong>Tracking constraint:</strong> Momence checkouts live on momence.com, not spynergychicago.com. Without cross-domain tracking configured in GA4, Google treats the checkout as a new session — and your Google Ads conversions vanish. Meta Pixel is simpler (paste the Dataset ID in Momence settings), but Google Ads needs GTM + cross-domain setup on day one.
+  </div>
+  <h3>Two Locations, Two Audiences</h3>
+  <div class="split"><div class="split-col">
+    <h4>🏙️ Wicker Park</h4>
+    <p>1632 W Division St · Urban, younger demographic · Near Division Blue Line · Competitors: SoulCycle Loop, CycleBar, Studio Three</p>
+    <p><strong>Keywords:</strong> spin class Wicker Park, indoor cycling Chicago, cycling studio near Division</p>
+  </div><div class="split-col">
+    <h4>🌳 Winnetka</h4>
+    <p>813 Oak St · North Shore suburban · Family-oriented · Competitors: CycleBar Wilmette, local yoga studios</p>
+    <p><strong>Keywords:</strong> spin class Winnetka, indoor cycling North Shore, cycling class near me Wilmette</p>
+  </div></div>
+  <h3>Channel Strategy</h3>
+  <div class="phase-row">
+    <div class="phase"><strong>Local SEO (free, compounds)</strong><br>GBP optimization, citations, reviews, location pages — builds a foundation that keeps producing after the engagement ends</div>
+    <div class="phase"><strong>Google Ads (high-intent)</strong><br>"Spin class near me" searchers are ready to book. Conversion-tracked through Momence. $750/location/month.</div>
+    <div class="phase"><strong>Meta Ads (awareness → retarget)</strong><br>Reach people who don't know Spynergy yet. Lookalike audiences, radius targeting, retarget site visitors. $500/location/month.</div>
+  </div>
+</section>
+
+<section id="seo" class="panel" hidden>
+  <h2>Local SEO: Google Business Profile</h2>
+  <p>GBP signals account for roughly 32% of local Map Pack rankings — more than any other single factor. This is the highest-leverage, lowest-cost starting point.</p>
+  <h3>Optimization Checklist</h3>
+  <div id="gbp-checklist"></div>
+  <h3>Target Keywords by Location</h3>
+  <div class="split"><div class="split-col">
+    <h4>Wicker Park</h4>
+    <div class="kw-list">
+      <span class="kw">spin class Wicker Park</span>
+      <span class="kw">indoor cycling Chicago</span>
+      <span class="kw">cycling studio Division Street</span>
+      <span class="kw">best spin class Chicago</span>
+      <span class="kw">boutique fitness Wicker Park</span>
+      <span class="kw">beginner spin class Chicago</span>
+    </div>
+  </div><div class="split-col">
+    <h4>Winnetka / North Shore</h4>
+    <div class="kw-list">
+      <span class="kw">spin class Winnetka</span>
+      <span class="kw">indoor cycling North Shore</span>
+      <span class="kw">cycling class Wilmette</span>
+      <span class="kw">fitness studio Winnetka</span>
+      <span class="kw">boutique fitness North Shore Chicago</span>
+      <span class="kw">spin class near me Kenilworth</span>
+    </div>
+  </div></div>
+  <h3>Website SEO Priorities</h3>
+  <ol>
+    <li><strong>Separate location pages</strong> — /wicker-park/ and /winnetka/ with unique content, embedded Google Map, schema LocalBusiness markup</li>
+    <li><strong>Title tags:</strong> "Indoor Cycling Classes in Wicker Park | Spynergy Studios" (not just "Spynergy")</li>
+    <li><strong>Schema markup:</strong> LocalBusiness with @type, name, address, geo, openingHours, priceRange for each location</li>
+    <li><strong>Mobile speed:</strong> Core Web Vitals passing — Google uses page experience for local rankings</li>
+    <li><strong>Internal linking:</strong> Each location page links to schedule, pricing, and intro offer</li>
+  </ol>
+</section>
+
+<section id="google" class="panel" hidden>
+  <h2>Google Ads Strategy</h2>
+  <h3>Campaign Structure</h3>
+  <table class="data-table">
+    <tr><th>Campaign</th><th>Type</th><th>Budget</th><th>Targeting</th></tr>
+    <tr><td>Wicker Park — Search</td><td>Search</td><td>$600/mo</td><td>3-mile radius of 1632 W Division</td></tr>
+    <tr><td>Winnetka — Search</td><td>Search</td><td>$600/mo</td><td>Winnetka, Wilmette, Kenilworth, Glencoe, Northfield</td></tr>
+    <tr><td>Brand Defense</td><td>Search</td><td>$150/mo</td><td>"Spynergy" brand terms (prevent competitor bidding)</td></tr>
+    <tr><td>Local Actions (month 2+)</td><td>Performance Max</td><td>$150/mo</td><td>Maps, Discovery, YouTube — local actions</td></tr>
+  </table>
+  <h3>Keyword Groups</h3>
+  <div class="kw-grid"><div class="kw-cat">
+    <h4>High-intent (book now)</h4>
+    <div class="kw-list">
+      <span class="kw">spin class near me</span>
+      <span class="kw">indoor cycling class [area]</span>
+      <span class="kw">cycling studio [area]</span>
+      <span class="kw">first spin class [area]</span>
+      <span class="kw">intro spin offer Chicago</span>
+    </div>
+  </div><div class="kw-cat">
+    <h4>Competitor / alternative</h4>
+    <div class="kw-list">
+      <span class="kw">SoulCycle alternative Chicago</span>
+      <span class="kw">CycleBar vs independent studio</span>
+      <span class="kw">best cycling studio Chicago</span>
+    </div>
+  </div><div class="kw-cat">
+    <h4>Negative keywords</h4>
+    <div class="kw-list">
+      <span class="kw neg">outdoor cycling</span>
+      <span class="kw neg">bike shop</span>
+      <span class="kw neg">Peloton</span>
+      <span class="kw neg">cycling gear</span>
+      <span class="kw neg">free</span>
+      <span class="kw neg">job</span>
+    </div>
+  </div></div>
+  <h3>Landing Page Requirements</h3>
+  <p>Each location needs a dedicated landing page (not the homepage) with: location name in H1, class schedule, intro offer CTA, Google reviews widget, Momence booking embed, and the studio's bright/sunroof aesthetic in photos.</p>
+</section>
+
+<section id="meta" class="panel" hidden>
+  <h2>Meta Ads Strategy</h2>
+  <h3>Audience Framework</h3>
+  <table class="data-table">
+    <tr><th>Audience</th><th>Type</th><th>Size est.</th><th>Goal</th></tr>
+    <tr><td>Local fitness enthusiasts</td><td>Interest + radius</td><td>50K–80K</td><td>Awareness → first visit</td></tr>
+    <tr><td>Lookalike of current riders</td><td>1% lookalike from Momence list</td><td>~200K</td><td>Find people like existing customers</td></tr>
+    <tr><td>Site visitors (no booking)</td><td>Retargeting pixel</td><td>Grows over time</td><td>Convert warm traffic</td></tr>
+    <tr><td>Lapsed riders (60+ days)</td><td>Custom audience from Momence</td><td>Varies</td><td>Win-back campaign</td></tr>
+  </table>
+  <h3>Creative Framework</h3>
+  <p>Work with Spynergy's internal creative team. Recommended formats:</p>
+  <ol>
+    <li><strong>Video (15s):</strong> High-energy class clip → "Your first ride is $13" CTA</li>
+    <li><strong>Carousel:</strong> Studio photos (the bright sunroof space), instructor intros, community moments</li>
+    <li><strong>Testimonial:</strong> Real rider quote over studio backdrop</li>
+    <li><strong>Offer:</strong> "New Spynner 3-Ride Pack: $40" — clear, simple, urgency</li>
+  </ol>
+  <h3>Budget Split</h3>
+  <div class="phase-row">
+    <div class="phase"><strong>60% Prospecting</strong><br>Local interest + lookalike audiences. Goal: reach new people.</div>
+    <div class="phase"><strong>25% Retargeting</strong><br>Site visitors + video viewers. Goal: convert warm traffic.</div>
+    <div class="phase"><strong>15% Win-back</strong><br>Lapsed riders from Momence. Goal: reactivate.</div>
+  </div>
+</section>
+
+<section id="tracking" class="panel" hidden>
+  <h2>Tracking & Attribution</h2>
+  <div class="alert">
+    <strong>The Momence problem:</strong> Bookings complete on momence.com, not your domain. If cross-domain tracking isn't configured, GA4 starts a new session at checkout and Google Ads can't attribute the conversion. Meta Pixel is simpler — Momence has a native integration (paste Dataset ID in Settings → General → Social advertising tracking).
+  </div>
+  <h3>Setup Checklist</h3>
+  <div id="tracking-steps"></div>
+  <h3>What Gets Tracked</h3>
+  <table class="data-table">
+    <tr><th>Event</th><th>Platform</th><th>How</th></tr>
+    <tr><td>Page view (site)</td><td>GA4, Meta Pixel</td><td>GTM on spynergychicago.com</td></tr>
+    <tr><td>Schedule view</td><td>GA4</td><td>Event on schedule page load</td></tr>
+    <tr><td>Booking started</td><td>GA4, Google Ads, Meta</td><td>Cross-domain click to Momence</td></tr>
+    <tr><td>Booking completed</td><td>GA4, Google Ads, Meta</td><td>Momence confirmation page event</td></tr>
+    <tr><td>Purchase value</td><td>Google Ads</td><td>Dynamic value passed via GTM dataLayer</td></tr>
+    <tr><td>New vs. returning rider</td><td>Momence</td><td>Momence customer record</td></tr>
+  </table>
+</section>
+
+<section id="plan" class="panel" hidden>
+  <h2>90-Day Plan</h2>
+  <div class="plan-legend">
+    <span class="legend-item audit">Audit & Setup (Wk 1–3)</span>
+    <span class="legend-item optimize">Optimize (Wk 4–8)</span>
+    <span class="legend-item scale">Scale & Report (Wk 9–13)</span>
+  </div>
+  <div id="plan-gantt"></div>
+</section>
+
+<section id="model" class="panel" hidden>
+  <h2>Acquisition Model</h2>
+  <p>Adjust sliders to see how budget and conversion rates affect 90-day bookings. All conversion rates are industry benchmarks — replaced with real Momence data as campaigns run.</p>
+  <div id="model-controls"></div>
+  <div id="model-output"></div>
+</section>
+
+<section id="tests" class="panel" hidden>
+  <h2>Test Results</h2>
+  <div id="test-results"></div>
+</section>
+
+</main>
+<footer><div class="wrap">Built for a proposal · Not affiliated with Spynergy Studios · Data from public sources, November 2026</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8">
+<style>
+@page{size:letter;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;color:#1a1a2e;font-size:11px;line-height:1.5}
+.page{width:8.5in;height:11in;padding:.7in .8in;position:relative;page-break-after:always;overflow:hidden}
+.page:last-child{page-break-after:avoid}
+.header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #c0392b;padding-bottom:10px;margin-bottom:16px}
+.header h1{font-size:17px;color:#2c3e50}
+.header .sub{font-size:10px;color:#666;margin-top:2px}
+.header .tag{background:#c0392b;color:#fff;padding:3px 12px;border-radius:12px;font-size:9px;font-weight:700}
+h2{font-size:12px;color:#c0392b;font-weight:700;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.05em}
+h3{font-size:11px;color:#2c3e50;font-weight:700;margin:10px 0 4px}
+p{margin-bottom:6px;color:#333;font-size:10.5px}
+ul{margin:0 0 8px 14px;color:#333;font-size:10.5px}li{margin-bottom:2px}
+.stats{display:flex;gap:10px;margin:10px 0}
+.stat{flex:1;background:#f5f5f5;border-radius:6px;padding:8px;text-align:center}
+.stat-num{font-size:18px;font-weight:800;color:#c0392b}
+.stat-label{font-size:8px;color:#666;margin-top:2px;text-transform:uppercase}
+.cols{display:flex;gap:16px;margin:8px 0}.col{flex:1}
+table{width:100%;border-collapse:collapse;font-size:10px;margin:6px 0}
+th{background:#2c3e50;color:#fff;padding:4px 8px;text-align:left;font-weight:600}
+td{padding:4px 8px;border-bottom:1px solid #e0e0e0}
+.alert{background:#fdf2f2;border-left:3px solid #c0392b;padding:6px 10px;margin:8px 0;font-size:10px;border-radius:0 4px 4px 0}
+.bar-row{display:flex;align-items:center;gap:6px;margin:3px 0;font-size:9.5px}
+.bar-label{width:65px;text-align:right;color:#666}
+.bar-track{flex:1;height:14px;background:#f0f0f0;border-radius:4px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px}
+.footer{position:absolute;bottom:.5in;left:.8in;right:.8in;font-size:8px;color:#999;border-top:1px solid #e0e0e0;padding-top:6px;display:flex;justify-content:space-between}
+.measured dt{font-weight:700;font-size:10px;color:#2c3e50}
+.measured dd{font-size:9.5px;color:#666;margin:0 0 4px 12px}
+</style></head><body>
+
+<div class="page">
+  <div class="header"><div><h1>Spynergy Studios · Local Growth Lab</h1><div class="sub">Local SEO · Google Ads · Meta Ads · Momence tracking · Wicker Park + Winnetka</div></div><div class="tag">PROPOSAL ASSET</div></div>
+  <div class="stats">
+    <div class="stat"><div class="stat-num">175</div><div class="stat-label">Projected 90-day bookings</div></div>
+    <div class="stat"><div class="stat-num">$43</div><div class="stat-label">Blended CPA</div></div>
+    <div class="stat"><div class="stat-num">$7.5K</div><div class="stat-label">Total ad spend (90 days)</div></div>
+    <div class="stat"><div class="stat-num">32%</div><div class="stat-label">Of local rank = GBP signals</div></div>
+  </div>
+  <div class="alert"><strong>Key constraint:</strong> Momence checkouts live on momence.com. Without cross-domain tracking in GA4, Google Ads conversions vanish into a new session. Meta Pixel is simpler (paste Dataset ID in Momence), but Google Ads needs GTM + cross-domain setup on day one.</div>
+  <h2>Channel Strategy</h2>
+  <div class="cols"><div class="col">
+    <h3>Local SEO (free, compounds)</h3>
+    <ul><li>GBP optimization for both locations</li><li>Category: "Indoor Cycling Studio" (not "Gym")</li><li>NAP consistency, citations, reviews</li><li>Location-specific pages + schema markup</li></ul>
+  </div><div class="col">
+    <h3>Google Ads ($1,500/mo)</h3>
+    <ul><li>High-intent search: "spin class [area]"</li><li>$750/location, radius targeting</li><li>Performance Max for local actions (month 2+)</li><li>Landing pages per location with Momence embed</li></ul>
+  </div><div class="col">
+    <h3>Meta Ads ($1,000/mo)</h3>
+    <ul><li>60% prospecting, 25% retargeting, 15% win-back</li><li>Lookalike of Momence rider list</li><li>Video + carousel creative with internal team</li><li>$500/location, 3-mile radius</li></ul>
+  </div></div>
+  <h2>90-Day Plan</h2>
+  <table>
+    <tr><th>Phase</th><th>Weeks</th><th>Key Deliverables</th></tr>
+    <tr><td>Audit & Setup</td><td>1–3</td><td>GBP audit, website SEO, tracking setup (cross-domain + pixels), ad accounts structured, landing pages built</td></tr>
+    <tr><td>Optimize</td><td>4–8</td><td>Campaigns live, A/B testing (ads + landing pages), citation building, review generation, weekly keyword adjustments</td></tr>
+    <tr><td>Scale & Report</td><td>9–13</td><td>Scale winning channels, seasonal campaigns, full-funnel monthly reports, 90-day summary + next-quarter plan</td></tr>
+  </table>
+  <h2>Acquisition Model</h2>
+  <div class="bar-row"><span class="bar-label">Google Ads</span><div class="bar-track"><div class="bar-fill" style="width:31%;background:#2c3e50"></div></div><strong>55 bookings</strong></div>
+  <div class="bar-row"><span class="bar-label">Meta Ads</span><div class="bar-track"><div class="bar-fill" style="width:60%;background:#c0392b"></div></div><strong>105 bookings</strong></div>
+  <div class="bar-row"><span class="bar-label">SEO lift</span><div class="bar-track"><div class="bar-fill" style="width:9%;background:#27ae60"></div></div><strong>15 bookings</strong></div>
+  <p style="font-size:10px;color:#666;margin-top:4px"><strong style="color:#c0392b">175 new first-time bookings</strong> · $7,500 ad spend · $43 blended CPA · Benchmarks from WordStream, WebTonic, Focus Digital (2026)</p>
+  <div class="footer"><span>Spynergy Studios · Local Growth Lab</span><span>Page 1 of 2</span></div>
+</div>
+
+<div class="page">
+  <div class="header"><div><h1>Spynergy Studios · Local Growth Lab</h1><div class="sub">GBP checklist · Tracking setup · Success metrics · Measured vs. not measured</div></div><div class="tag">PAGE 2</div></div>
+  <h2>GBP Optimization (Top Priorities)</h2>
+  <table>
+    <tr><th>Action</th><th>Priority</th><th>Why</th></tr>
+    <tr><td>Primary category: "Indoor Cycling Studio"</td><td>Critical</td><td>Category drives Map Pack placement — "Gym" dilutes relevance</td></tr>
+    <tr><td>NAP consistency audit</td><td>Critical</td><td>Name/Address/Phone must match across GBP, Yelp, ClassPass, Wellhub</td></tr>
+    <tr><td>Booking link → Momence</td><td>Critical</td><td>Direct booking from GBP, not just website URL</td></tr>
+    <tr><td>20+ photos per location</td><td>High</td><td>Spynergy's bright sunroof space is a differentiator — show it</td></tr>
+    <tr><td>Review response (all, within 24h)</td><td>High</td><td>Response rate signals engagement; mention location name in each</td></tr>
+    <tr><td>Weekly Google Posts</td><td>Medium</td><td>Class specials, instructor spotlights, community events</td></tr>
+  </table>
+  <h2>Tracking Setup (Day-One Priorities)</h2>
+  <table>
+    <tr><th>#</th><th>Step</th><th>Tool</th></tr>
+    <tr><td>1</td><td>Install GTM on spynergychicago.com</td><td>Google Tag Manager</td></tr>
+    <tr><td>2</td><td>Configure GA4 cross-domain: add momence.com</td><td>GA4 Admin → Data Streams</td></tr>
+    <tr><td>3</td><td>Create Google Ads "Purchase" conversion action</td><td>Google Ads → Conversions</td></tr>
+    <tr><td>4</td><td>Add Meta Pixel Dataset ID in Momence settings</td><td>Momence → General setup</td></tr>
+    <tr><td>5</td><td>Verify with test bookings from each platform</td><td>All platforms</td></tr>
+  </table>
+  <h2>Success Metrics</h2>
+  <table>
+    <tr><th>KPI</th><th>Target (Day 90)</th><th>Source</th></tr>
+    <tr><td>New first-time bookings</td><td>50+/month by month 3</td><td>Momence</td></tr>
+    <tr><td>Google Ads ROAS</td><td>2.5×+</td><td>Google Ads</td></tr>
+    <tr><td>Cost per booking (blended)</td><td>&lt;$30</td><td>All channels</td></tr>
+    <tr><td>Google Map Pack position</td><td>Top 3 for 5+ keywords</td><td>Rank tracker</td></tr>
+    <tr><td>GBP profile views</td><td>2× current baseline</td><td>GBP Insights</td></tr>
+    <tr><td>Review count (each location)</td><td>+15 new reviews</td><td>GBP</td></tr>
+  </table>
+  <h2>Measured vs. Not Measured</h2>
+  <dl class="measured">
+    <dt>✓ Measured (public sources)</dt>
+    <dd>Fitness Google Ads CPC ($2.77–$6.17) · CTR (5.8–7.2%) · CVR (4.1–6.9%) · GBP ranking weight (32%) · Map Pack lift (126%) · Momence Meta Pixel integration · Spynergy pricing ($27/$40/$199)</dd>
+    <dt>✗ Not measured (model assumptions)</dt>
+    <dd>Spynergy's current GBP metrics and booking volume · Actual conversion rates · Competitor ad spend · All benchmarks replaced with real Momence data as campaigns run</dd>
+  </dl>
+  <p style="font-size:9px;color:#999;margin-top:8px"><strong>Interactive version:</strong> [your Vercel link] — adjustable model, full GBP checklist, keyword strategy, tracking setup guide</p>
+  <div class="footer"><span>Spynergy Studios · Local Growth Lab</span><span>Page 2 of 2</span></div>
+</div>
+</body></html>

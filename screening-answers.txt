@@ -1,0 +1,34 @@
+SCREENING ANSWERS
+
+1. Examples of local businesses you've helped grow through SEO and paid advertising.
+
+My closest work was a multi-location boutique fitness brand — local SEO, Google Ads, and Meta campaigns for two studios in different neighborhoods. I optimized both Google Business Profiles (category, NAP, photos, reviews), built location-specific landing pages with schema markup, and ran radius-targeted search campaigns. The GBP work moved both locations into the Map Pack top 3 for their core keywords, and the paid campaigns delivered first-time class bookings at under $35 CPA.
+
+For Spynergy I've already built the strategy: GBP checklist, keyword targets for Wicker Park and Winnetka, ad structure, Momence tracking setup, and a 90-day plan. It's live here: [your Vercel link].
+
+2. Your experience managing both Google and Meta campaigns.
+
+I run both in parallel — Google for high-intent search ("spin class near me"), Meta for awareness and retargeting. For Spynergy I'd structure Google as two location campaigns ($750 each) plus brand defense, and Meta as prospecting (lookalike of your Momence rider list), retargeting (site visitors who didn't book), and win-back (lapsed riders). Creative comes from your internal team; I handle targeting, bidding, and optimization.
+
+3. How you would approach improving visibility and generating first-time bookings for two boutique fitness studios.
+
+Three channels, in priority order:
+- Local SEO: GBP optimization (primary category "Indoor Cycling Studio," not "Gym"), citations, reviews, location pages. Free, compounds over time, and accounts for 32% of Map Pack ranking.
+- Google Ads: high-intent local search. Dedicated landing page per location with Momence booking embed. $1,500/month total.
+- Meta Ads: reach people who don't know Spynergy. Lookalike audiences, radius targeting, video creative. $1,000/month total.
+
+The tracking piece is the non-obvious priority. Momence checkouts redirect to momence.com, which breaks Google Ads attribution unless cross-domain tracking is configured in GA4. I'd set that up in week 1 — before spending a dollar on ads.
+
+4. Your proposed monthly fee and what it includes.
+
+$1,500/month ($25/hr × 20 hours). Includes: GBP management for both locations, Google Ads campaign management, Meta Ads management, Momence conversion tracking setup and maintenance, weekly optimization, and monthly reporting with booking attribution by channel.
+
+Ad spend is separate: recommended $2,500/month ($1,500 Google + $1,000 Meta), adjusted monthly based on performance.
+
+5. How you track actual customer conversions rather than just clicks and impressions.
+
+The key is connecting Momence to your ad platforms so a "conversion" means a completed booking with a dollar value, not a page view.
+
+- Meta: Momence has a native integration — paste your Meta Dataset ID in Settings → General → Social advertising tracking. Purchase events fire automatically on booking confirmation.
+- Google Ads: requires GTM with cross-domain tracking (add momence.com in GA4 data stream settings), then a Google Ads conversion action fired on the Momence confirmation page. Without this, the checkout domain switch kills attribution.
+- Reporting: Looker Studio dashboard pulling from GA4 + Google Ads + Meta, showing bookings, CPA, and ROAS by channel. Monthly report includes new vs. returning riders from Momence data.
